@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Portafolio - Mis Gustos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,11 +18,11 @@
 
   <!-- Barra de navegación -->
   <header class="navbar">
-    <div class="logo">PORTAFOLIO</div>
+    <div class="logo">PORTAFOLIO<span>.</span></div>
     <nav>
       <a href="#">Inicio</a>
       <a href="#">¿Quién soy?</a>
-      <a href="#">Gustos</a>
+      <a href="#" class="active">Gustos</a>
       <a href="#">Proyectos</a>
       <a href="#">Contacto</a>
     </nav>
@@ -29,70 +32,69 @@
 
     <!-- Encabezado principal -->
     <div class="hero-text">
-      <span class="badge">💬 HABLEMOS UN POCO DE MÍ</span>
+      <span class="badge">✨ EXPLORA MI MUNDO</span>
       <h1>Un poco de mi vida</h1>
       <p class="description">
-        Pasa el cursor sobre cada tarjeta para ver lo que me apasiona: desde la cancha y los motores, hasta la adrenalina de las artes marciales y los videojuegos.
+        Pasa el cursor sobre cada tarjeta para descubrir lo que me mueve: desde el ritmo en la cancha y los motores, hasta la adrenalina de las artes marciales y los videojuegos.
       </p>
     </div>
 
-    <!-- Layout de 2 Columnas -->
+    <!-- Layout de 2 Columnas (Invertido: Media Izquierda / Tarjetas Derecha) -->
     <div class="main-layout">
       
-      <!-- Columna Izquierda: Grilla de Tarjetas -->
+      <!-- Columna Izquierda: Imagen Grande (Sticky) -->
+      <aside class="media-container">
+        <div class="media-wrapper">
+          <!-- Cambia "tu-imagen.jpg" por la ruta o enlace de la imagen que quieras mostrar -->
+          <img src="1108094.jpg" alt="Imagen destacada de mi portafolio" class="sticky-media">
+          <div class="media-overlay"></div>
+        </div>
+      </aside>
+
+      <!-- Columna Derecha: Grilla de Tarjetas -->
       <section class="grid-container">
         
         <div class="card" data-img="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDJkcTFoajZob3RrZTl2dGZ3NWJtbmtlMmFhcm1mdWE4MzN0ZHBlciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/flXG8aoRfzZAs/giphy.gif">
           <div class="card-header">
-            <span class="icon">⚽</span>
+            <div class="icon-box">⚽</div>
             <h3>Fútbol</h3>
           </div>
           <p>Pasión por el balón, juego rápido por las bandas, paredes y competencia en cada partido.</p>
         </div>
 
-        <div class="card" data-img="https://media.tenor.com/MK5PxS2UPXsAAAAM/cat-gaming.gif">
+        <div class="card" data-img="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnFwbjcyc2dhbDNrYXoxOHc2dWhsM3R5MDV3Z3h4OXBpaDd6dGEzNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/C4TzwUaTEesY8htJsg/giphy.gif">
           <div class="card-header">
-            <span class="icon">🎮</span>
+            <div class="icon-box">🎮</div>
             <h3>Videojuegos</h3>
           </div>
           <p>Partidas competitivas, modos carrera, mundos abiertos e historias llenas de acción.</p>
         </div>
 
-        <div class="card" data-img="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2x5bTB4Nm56bGZ5bW55bTB4Nm56bGZ5bW55bTB4Nm56bGZ5/tqfS3mgQU28ko/giphy.gif">
+        <div class="card" data-img="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmNzcXBscnlrZmRuamZib2E0dGdveDR6NW5oeWZwOTl4MGFkbmx2MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Xr8lYAdQFMWfMhij4w/giphy.gif">
           <div class="card-header">
-            <span class="icon">🎧</span>
+            <div class="icon-box">🎧</div>
             <h3>Escuchar música</h3>
           </div>
           <p>El ritmo perfecto para entrenar, programar o desconectar un rato del mundo.</p>
         </div>
 
-
         <div class="card" data-img="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHZtMmFqa3h3N2psODExOHM2YnRvYTllejJpenA4ZGN4OHcxbDY0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ya8cEbLU2VwILunsw0/giphy.gif">
           <div class="card-header">
-            <span class="icon">🏍️</span>
+            <div class="icon-box">🏍️</div>
             <h3>Motos</h3>
           </div>
           <p>Velocidad, adrenalina en dos ruedas, ingeniería y libertad en la carretera.</p>
         </div>
 
-        <div class="card" data-img="https://i.redd.it/vyut3g2x19gf1.gif">
+        <div class="card" data-img="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM25hZ2JyNW1xZnUxem53MnJuMHVldnB1bXA3cm5vcDU4ZWxvdmtpNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/jwY8yH6cTBgZygHNUk/giphy.gif">
           <div class="card-header">
-            <span class="icon">🥊</span>
+            <div class="icon-box">🥊</div>
             <h3>MMA</h3>
           </div>
           <p>Artes marciales mixtas, disciplina, striking, lucha y mentalidad dentro del octágono.</p>
         </div>
 
       </section>
-
-      <!-- Columna Derecha: Video fijo (Sticky) -->
-      <aside class="media-container">
-        <video autoplay loop muted playsinline class="sticky-media">
-          <!-- Cambia "video.mp4" por el nombre del video que tengas en tu carpeta -->
-          <source src="video.mp4" type="video/mp4">
-          Tu navegador no soporta la etiqueta de video.
-        </video>
-      </aside>
 
     </div>
 
@@ -101,5 +103,4 @@
   <script src="script.js"></script>
 </body>
 </html>
-
 
